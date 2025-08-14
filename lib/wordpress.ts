@@ -14,6 +14,9 @@ import type {
 
 const baseUrl = process.env.WORDPRESS_URL;
 
+console.log("WordPress URL from env:", process.env.WORDPRESS_URL);
+console.log("Base URL:", baseUrl);
+
 if (!baseUrl) {
   throw new Error("WORDPRESS_URL environment variable is not defined");
 }

@@ -20,7 +20,7 @@ import {
 import { Section, Container, Prose } from "@/components/craft";
 import { PostCard } from "@/components/posts/post-card";
 import { FilterPosts } from "@/components/posts/filter";
-import { SearchInput } from "@/components/posts/search-input";
+import { SearchInput } from "@/components/search-input";
 
 import type { Metadata } from "next";
 

@@ -27,7 +27,7 @@ const ToDelete = () => {
     <main className="space-y-6">
       <Prose>
         <h1>
-          <Balancer>Headless WordPress built with the Next.js</Balancer>
+          <Balancer>a blog to share my thoughts and ideas.</Balancer>
         </h1>
 
         <p>

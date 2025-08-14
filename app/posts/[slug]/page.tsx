@@ -93,15 +93,8 @@ export default async function Page({
               ></span>
             </Balancer>
           </h1>
-          <div className="flex justify-between items-center gap-4 text-sm mb-4">
-            <h5>
-              Published {date} by{" "}
-              {author.name && (
-                <span>
-                  <a href={`/posts/?author=${author.id}`}>{author.name}</a>{" "}
-                </span>
-              )}
-            </h5>
+          <div className="flex justify-between items-center gap-4 text-sm mb-4 border-b pb-8">
+            <h5>Published {date}</h5>
 
             <Link
               href={`/posts/?category=${category.id}`}
